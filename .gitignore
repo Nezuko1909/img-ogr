@@ -14,3 +14,4 @@ htmlcov/
 Thumbs.db
 *.swp
 *.swo
+__pycache__
